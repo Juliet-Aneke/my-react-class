@@ -8,11 +8,18 @@ import CostList from "./components/CostList";
 import TaskList from "./components/TaskList";
 import SalaryList from "./components/SalaryList";
 import Counter from "./components/Counter";
+import CourseForm from "./components/CourseForm";
 import PasswordInput from "./components/PasswordInput";
 import LightSwitch from "./components/LightSwitch";
 import ContactForm from "./components/ContactForm";
 import WelcomeMessage from "./components/WelcomeMessage";
 import AddTwo from "./components/AddTwo";
+import Header from "./components/Header";
+import Menu from "./components/Menu";
+import Login from "./components/Login";
+import BookingForm from "./components/BookingForm";
+import AddProductForm from "./components/AddProductForm";
+
 
 
 
@@ -21,6 +28,8 @@ import AddTwo from "./components/AddTwo";
     <>
 
     <Container>
+      <Header />
+      <Login />
       <SayHello />
       <Welcome />
       <Welcome />
@@ -39,11 +48,14 @@ import AddTwo from "./components/AddTwo";
       <TaskList />
       <SalaryList />
       <Counter />
+      <Menu />
       <WelcomeMessage />
       <ContactForm />
+      <CourseForm />
+      <AddProductForm />
       <PasswordInput />
       <LightSwitch />
-
+      <BookingForm />
     </Container>
 
   </>
