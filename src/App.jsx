@@ -1,4 +1,5 @@
 import Container from "./components/Container";
+import StudentForm from "./components/StudentForm";
 import SayHello from "./components/SayHello";
 import Welcome from "./components/Welcome";
 import ProductList from "./components/ProductList";
@@ -16,9 +17,14 @@ import WelcomeMessage from "./components/WelcomeMessage";
 import AddTwo from "./components/AddTwo";
 import Header from "./components/Header";
 import Menu from "./components/Menu";
+import MakeAnnoucement from "./components/MakeAnnouncement";
 import Login from "./components/Login";
 import BookingForm from "./components/BookingForm";
 import AddProductForm from "./components/AddProductForm";
+import Features from "./components/Features";
+import StoreItem from "./components/StoreItem";
+import StoreList from "./components/StoreList";
+import { Toaster } from "react-hot-toast";
 
 
 
@@ -28,11 +34,13 @@ import AddProductForm from "./components/AddProductForm";
     <>
 
     <Container>
+      <Toaster/>
       <Header />
+      <StudentForm />
       <Login />
       <SayHello />
       <Welcome />
-      <Welcome />
+      <MakeAnnoucement/>
       <div className="flex flex-col items-center w-full border">
     <h2 className="font-bold text-5xl"> Our Products </h2>
     <ProductList/>
@@ -51,6 +59,9 @@ import AddProductForm from "./components/AddProductForm";
       <Menu />
       <WelcomeMessage />
       <ContactForm />
+      <Features />
+      <StoreItem />
+      <StoreList />
       <CourseForm />
       <AddProductForm />
       <PasswordInput />
